@@ -1,0 +1,87 @@
+# 4-to-2 Priority Encoder using Verilog HDL
+
+## 📌 Overview
+
+This project implements a 4-to-2 Priority Encoder using Verilog HDL.
+
+The encoder has four inputs:
+
+I3, I2, I1, I0
+
+The priority order is:
+
+I3 > I2 > I1 > I0
+
+If multiple inputs are HIGH at the same time, the highest-priority
+input is selected.
+
+## 🎯 Objective
+
+To design, simulate and verify a 4-to-2 Priority Encoder using
+Verilog HDL.
+
+## 🔧 Inputs
+
+- I[3:0] - Four input signals
+
+## 🔧 Outputs
+
+- Y[1:0] - Encoded output
+- VALID - Indicates whether any input is HIGH
+
+## 📊 Truth Table
+
+| I3 | I2 | I1 | I0 | Y1 | Y0 | VALID |
+|----|----|----|----|----|----|-------|
+| 0  | 0  | 0  | 0  | 0  | 0  | 0 |
+| 0  | 0  | 0  | 1  | 0  | 0  | 1 |
+| 0  | 0  | 1  | X  | 0  | 1  | 1 |
+| 0  | 1  | X  | X  | 1  | 0  | 1 |
+| 1  | X  | X  | X  | 1  | 1  | 1 |
+
+## 🛠️ Tools Used
+
+- Verilog HDL
+- Icarus Verilog
+- GTKWave
+- VS Code
+
+## 📂 Files
+
+priority_encoder.v
+    Main Verilog design
+
+priority_encoder_tb.v
+    Testbench for simulation
+
+expected_output.txt
+    Expected simulation result
+
+## ▶️ Simulation
+
+Compile the design:
+
+iverilog -o priority_encoder_sim priority_encoder.v priority_encoder_tb.v
+
+Run the simulation:
+
+vvp priority_encoder_sim
+
+## 📌 Applications
+
+Priority encoders are used in:
+
+- Interrupt controllers
+- CPU systems
+- Digital communication
+- Arbitration circuits
+- Data processing systems
+- VLSI digital circuits
+
+## 👨‍💻 Author
+
+Your Name
+
+## 📜 License
+
+This project is created for educational purposes.

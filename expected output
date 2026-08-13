@@ -1,0 +1,12 @@
+Time=0  | I=0000 | Y=00 | VALID=0
+Time=10 | I=0001 | Y=00 | VALID=1
+Time=20 | I=0010 | Y=01 | VALID=1
+Time=30 | I=0100 | Y=10 | VALID=1
+Time=40 | I=1000 | Y=11 | VALID=1
+Time=50 | I=1010 | Y=11 | VALID=1
+Time=60 | I=0111 | Y=10 | VALID=1
+Time=70 | I=1111 | Y=11 | VALID=1
+
+---------------------------------------
+ PRIORITY ENCODER TEST COMPLETED
+---------------------------------------
